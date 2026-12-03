@@ -22,8 +22,8 @@ I ran the SQL queries in Supabase, checked table columns, and verified numbers, 
 - Data cleaning (removing duplicates, standardising text, and handling missing values) must happen before building business dashboards or setting goals.
 
 #### Files
-- `individual/week1_customers_exploration.sql` — my SQL queries
-- `individual/week1_results_screenshot.png` — screenshot of results
+- `individual/week1_customers_exploration.sql`- my SQL queries
+- `individual/week1_results_screenshot.png` - screenshot of results
 
 #### Team's work
 - https://docs.google.com/presentation/d/1UPVE9UQ09-504vUnowH7sNcpPAPf3SKJEsUzIjcdiGI/edit?usp=sharing
