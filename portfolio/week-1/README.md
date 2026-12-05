@@ -21,3 +21,5 @@ I ran the SQL queries in Supabase, checked table columns, and verified numbers, 
 - SQL treats text as case-sensitive and counts extra spaces as separate characters, which can quietly split an entry into multiple separate records
 - Data cleaning (removing duplicates, standardising text, and handling missing values) must happen before building business dashboards or setting goals.
 
+#### Team's Shared Data Landscape Slide: https://docs.google.com/presentation/d/1UPVE9UQ09-504vUnowH7sNcpPAPf3SKJEsUzIjcdiGI/edit?usp=sharing
+
