@@ -1,6 +1,6 @@
 --How many customers are there?
 SELECT COUNT(*) AS customer_count FROM customers;
---3105
+--3150
 
 --Which columns and data are in the table?
 SELECT * FROM customers LIMIT 10;
