@@ -8,7 +8,7 @@ The sales table has 15,234 rows, 5,116 duplicates, 1,487 no customer IDs, and 30
 **What AI did and what I did:**
 I ran the SQL queries in Supabase, checked table columns, and verified numbers, while AI helped me check my SQL syntax (COUNT, DISTINCT, IS NULL) and fix small errors. 
 
-**Week 10 presentation: I choose query: 1 (Duplicates)** — because finding 5,116 duplicate rows shows that this many are counted twice, and this is why we need to clean the data before calculating real sales totals.
+**Week 10 presentation: I choose query 1 (Duplicates)** — because finding 5,116 duplicate rows shows that this many are counted twice, and this is why we need to clean the data before calculating real sales totals.
 
 ## Group work: exploring UbranStyle's 'customers' table
 
