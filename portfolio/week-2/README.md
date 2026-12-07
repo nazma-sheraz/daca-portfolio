@@ -4,4 +4,4 @@
 
 <ins>What AI did:</ins> AI helped explain SQL functions like `COALESCE`, `INITCAP(TRIM())`, and `TO_DATE` vs. `TO_CHAR` and format the board summary, while I ran the diagnostic queries in Supabase, verified all counts against the dataset rules, and structured the portfolio files.
 
-<ins>Final presentation pick (Week 10):</ins> I chose the **5,116 duplicate invoice rows** in the `sales` table because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in board reports.
+<ins>Final presentation pick (Week 10):</ins> I chose the **5,116 duplicate invoice rows** in the `sales` table because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in reports.
