@@ -35,15 +35,27 @@ SELECT COUNT(*) - COUNT(email) AS missing_emails
 FROM customers;
 --380
 
+----ADVANCED EXTENSION Task card B:------
 --Are there any duplicate emails?
 SELECT COUNT(email) AS non_null_emails,
        COUNT(DISTINCT email) AS unique_emails
 FROM customers;
 --non_null_emails: 2770, unique_emails: 2640 = 130 duplicate emails
 
+--Count Customers by city...
 SELECT city, COUNT(*) AS customer_count
 FROM customers
 GROUP BY city
 ORDER BY customer_count DESC;
---
+--Tallinn 1135, Tartu 607, Pärnu 310, Narva 168, Viljandi 103
+
+--Find more recent customers (registered in the last 6 months):
+SELECT * FROM customers
+WHERE registration_date >= '2024-07-01'
+ORDER BY registration_date DESC;
+---
+SELECT COUNT(*) AS recent_customers
+FROM customers
+WHERE registration_date >= '2024-07-01';
+--425 recent customers since 2024-07-01
 
