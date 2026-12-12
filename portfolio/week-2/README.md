@@ -1,4 +1,4 @@
-### Week 2: Data quality audit
+## Week 2: Data quality audit
 
 **What I did:** As part of our 4-person data audit of the UrbanStyle database, I audited the **Products (`Card C`)** table-identifying **12 duplicate product names** (`362` rows → `350` unique products), verifying **0 NULLs** and **0 invalid prices**, and standardising/translating the **5 product categories** into English via `CASE WHEN` on `products_test`.
 
