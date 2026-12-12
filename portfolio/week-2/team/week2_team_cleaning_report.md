@@ -12,3 +12,5 @@
 * **Biggest surprise:** `0` orphan records across all tables, and the `12` unsold products match the `12` duplicate product names—meaning all `350` real products actually sell, while `33.6%` of sales rows (`5,116`) are duplicates.
 * **Recommendations:** Deduplicate `sales` (`5,116` rows) and `products` (`12` rows) before joining; merge `130` duplicate customer emails; enforce dropdown city validation at sign-up.
 * **Missing data:** Keep `1,487` guest sales (`NULL` `customer_id`) for total revenue but exclude from customer profiling; review `592` dormant customer accounts.
+
+Team slide link: https://docs.google.com/presentation/d/1m5M6Rkp-sO05Jfb_SESsaozxjx0ldzIcpJ0-J6d-3FM/edit?usp=sharing
