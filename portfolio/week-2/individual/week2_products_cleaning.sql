@@ -58,7 +58,7 @@ WHERE category != INITCAP(TRIM(category));
 SELECT category, COUNT(*) AS count
 FROM products_test
 GROUP BY category ORDER BY category;
----5 consistent categroies standardised.
+---5 consistent categories standardised.
 
 --Standardise categories
 UPDATE products_test
