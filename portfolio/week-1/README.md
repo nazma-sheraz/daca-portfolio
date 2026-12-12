@@ -15,7 +15,7 @@
 - The sales table has 15,234 rows, 5,116 duplicates, 1,487 no customer IDs, and 305 refunds (0 or less). 
 
 #### Final presentation pick (week 10)
-I choose duplicates - because finding 5,116 duplicate rows shows that this many are counted twice, and this is why we need to clean the data before calculating real sales totals.
+I choose **duplicates** - because finding 5,116 duplicate rows shows that this many are counted twice, and this is why we need to clean the data before calculating real sales totals.
 
 #### Team's shared data landscape slide: https://docs.google.com/presentation/d/10CKXywuXI2M7SzYjDbUw6Oo9ajuZGbvEAq9xdQsC_q4/edit?usp=sharing
 
