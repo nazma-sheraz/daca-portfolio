@@ -1,4 +1,4 @@
-## Week 1: SQL basics</ins>
+## Week 1: SQL basics
 
 
 #### What I did
