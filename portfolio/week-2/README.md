@@ -10,6 +10,6 @@ AI helped explain SQL functions like `COALESCE`, `INITCAP(TRIM())`, and `CASE WH
 
 **Final presentation pick (Week 10)** 
 
-I choose the `5,116` duplicate invoice rows in the `sales` table because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in board reports.
+I choose the **`5,116` duplicate invoice rows in the `sales` table**  because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in board reports.
 
 **Team Presentation Slides:** https://docs.google.com/presentation/d/1m5M6Rkp-sO05Jfb_SESsaozxjx0ldzIcpJ0-J6d-3FM/edit?usp=sharing
