@@ -1,4 +1,4 @@
-## Week 2 team data cleaning summary
+## Week 2 team data cleaning summary report
 
 **Dataset:** UrbanStyle.ltd (`sales`, `customers`, `products`)
 
