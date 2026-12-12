@@ -1,7 +1,9 @@
-## Week 2: Data quality audit
+### Week 2: Data quality audit
 
-<ins>What I did:</ins> I audited the UrbanStyle database and found 5,116 duplicate rows in `sales`, 380 customers missing an email address, 54 inconsistent city spellings across 12 real cities, and 50 impossible future dates after February 28, 2025. 
+**What I did:** As part of our 4-person data audit of the UrbanStyle database, I audited the **Products (`Card C`)** table-identifying **12 duplicate product names** (`362` rows → `350` unique products), verifying **0 NULLs** and **0 invalid prices**, and standardising/translating the **5 product categories** into English via `CASE WHEN` on `products_test`.
 
-<ins>What AI did:</ins> AI helped explain SQL functions like `COALESCE`, `INITCAP(TRIM())`, and `TO_DATE` vs. `TO_CHAR` and format the board summary, while I ran the diagnostic queries in Supabase, verified all counts against the dataset rules, and structured the portfolio files.
+**What AI did:** AI helped explain SQL functions like `COALESCE`, `INITCAP(TRIM())`, and `CASE WHEN` and format our reports, while I ran the diagnostic and standardisation queries in Supabase, verified all counts against the dataset rules, and structured the portfolio files.
 
-<ins>Final presentation pick (Week 10):</ins> I chose the **5,116 duplicate invoice rows** in the `sales` table because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in reports.
+**Final presentation pick (Week 10):** I chose the `5,116` duplicate invoice rows in the `sales` table because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in board reports.
+
+**Team Presentation Slides:** https://docs.google.com/presentation/d/1m5M6Rkp-sO05Jfb_SESsaozxjx0ldzIcpJ0-J6d-3FM/edit?usp=sharing
