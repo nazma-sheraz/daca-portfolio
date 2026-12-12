@@ -9,4 +9,4 @@
 AI helped explain `INNER JOIN`, `LEFT JOIN`, and `GROUP BY` rules and check query syntax, while I ran the Step 0 cleaning script and all diagnostic, "Try it yourself," and campaign queries in Supabase, verified every result against the expected counts, and structured the portfolio files.
 
 #### Final presentation pick (week 10)
-I chose **Query 2 (customers who never bought, by City)** because using a `LEFT JOIN` makes it easy to spot registered users with zero orders, showing Anna that Tallinn (231) and Tartu (133) hold the largest pools of registered non-buyers, giving Anna clear geographic priorities for a first-purchase welcome email campaign.
+I choose **Query 2 (customers who never bought, by City)** because using a `LEFT JOIN` makes it easy to spot registered users with zero orders, showing Anna that Tallinn (231) and Tartu (133) hold the largest pools of registered non-buyers, giving Anna clear geographic priorities for a first-purchase welcome email campaign.
