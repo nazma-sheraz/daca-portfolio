@@ -15,6 +15,6 @@ I choose the **`5,116` duplicate invoice rows in the `sales` table**  because re
 ## Group work-Task card C: Products cleaning - Summary & recommendations
 
 The only real issue was 12 duplicate product names. Once these are deleted so that it’s just 1 product per row, sales won't accidentally get split between duplicates when we link all the tables together.
-Everything else came back at 0: 0 missing values, 0 negative/extreme prices, and all 5 categories are clean. That means every item has its name, category, selling and cost price filled in, so profit and category totals won't break on NULLs. But We should still have a standardisation rule in place for consistent future inputs.
+Everything else came back at 0: 0 missing values, 0 negative/extreme prices, and all 5 categories are clean. That means every item has its name, category, selling and cost price filled in, so profit and category totals won't break on NULLs. But We should still have a standardisation rule in place for consistent future inputs e.g. drop down list.
 
-**Team Presentation Slides:** https://docs.google.com/presentation/d/1m5M6Rkp-sO05Jfb_SESsaozxjx0ldzIcpJ0-J6d-3FM/edit?usp=sharing
+**Team presentation slide:** https://docs.google.com/presentation/d/1m5M6Rkp-sO05Jfb_SESsaozxjx0ldzIcpJ0-J6d-3FM/edit?usp=sharing
