@@ -59,7 +59,8 @@ WHERE category != INITCAP(TRIM(category));
 SELECT category, COUNT(*) AS count
 FROM products_test
 GROUP BY category ORDER BY category;
----5 consistent categories standardised.
+---5 consistent categories standardised: Accessories, Footwear, Kidswear, Menswear, Womenswear
+  
 
 --Standardise categories
 UPDATE products_test
