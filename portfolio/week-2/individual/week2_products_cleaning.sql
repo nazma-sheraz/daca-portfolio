@@ -44,8 +44,9 @@ GROUP BY category
 ORDER BY category;
 --  5 clean categories: aksessuaarid, jalanõusid, laste_riided, meeste_riided, naiste_riided,
 
-	
---ADVANCED EXTENSION (30%) — Optional:
+------------------------------------------
+      ADVANCED EXTENSION Task C:
+------------------------------------------
 --If the base level is done and you still have time, run the cleaning:
 -- Standardise category names
 UPDATE products_test
