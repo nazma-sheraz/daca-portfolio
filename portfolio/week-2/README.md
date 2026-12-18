@@ -12,7 +12,7 @@ AI helped explain SQL functions like `COALESCE`, `INITCAP(TRIM())`, and `CASE WH
 
 I choose the **`5,116` duplicate invoice rows in the `sales` table**  because removing over one-third of false duplicate records has the biggest immediate impact on preventing inflated revenue figures in board reports.
 
-## Week 2 Group work-Role C: Products & Inventory - Summary & recommendations
+## Week 2 Group work-Role C: Products cleaning - Summary & recommendations
 
 The only real issue was 12 duplicate product names. Once these are deleted so that it’s just 1 product per row, sales won't accidentally get split between duplicates when we link all the tables together.
 Everything else came back at 0: 0 missing values, 0 negative/extreme prices, and all 5 categories are clean. That means every item has its name, category, selling and cost price filled in, so profit and category totals won't break on NULLs. But We should still have a standardisation rule in place for consistent future inputs.
