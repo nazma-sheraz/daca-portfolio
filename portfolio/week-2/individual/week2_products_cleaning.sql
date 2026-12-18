@@ -42,7 +42,7 @@ SELECT category, COUNT(*) AS count
 FROM products_test
 GROUP BY category
 ORDER BY category;
---  5 clean categories: aksessuaarid, jalanõusid, laste_riided, meeste_riided, naiste_riided,
+--5 clean categories: aksessuaarid, jalanõusid, laste_riided, meeste_riided, naiste_riided
 
 ------------------------------------------
       ADVANCED EXTENSION Task C:
@@ -59,8 +59,7 @@ WHERE category != INITCAP(TRIM(category));
 SELECT category, COUNT(*) AS count
 FROM products_test
 GROUP BY category ORDER BY category;
----5 consistent categories standardised: Accessories, Footwear, Kidswear, Menswear, Womenswear
-  
+---5 consistent categories standardised 
 
 --Standardise categories
 UPDATE products_test
