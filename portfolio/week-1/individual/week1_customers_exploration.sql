@@ -12,12 +12,12 @@ FROM customers
 ORDER BY clean_city;
 --Haapsalu, Jõhvi, Kuressaare, Narva, Paide, Pärnu, Rakvere, Tallinn, Tartu, Valga, Viljandi, Võru
 
--- Tallinn customers, sorted by name
+--Tallinn customers, sorted by name
 SELECT * FROM customers
 WHERE city = 'Tallinn'
 ORDER BY last_name ASC
 LIMIT 15;
---
+--1st customer Annika Aas, 15th customer Maris Aas
 
 -- Earliest and most recent registration
 SELECT MIN(registration_date) AS earliest,
@@ -25,7 +25,7 @@ SELECT MIN(registration_date) AS earliest,
 FROM customers;
 --earliest: 2020-01-02, latest: 2025-02-27
 
--- How many customers are missing a first name?
+-- How many customers are missing a first name? 
 SELECT COUNT(*) - COUNT(first_name) AS missing_first_names
 FROM customers;
 --0
@@ -35,7 +35,9 @@ SELECT COUNT(*) - COUNT(email) AS missing_emails
 FROM customers;
 --380
 
-----ADVANCED EXTENSION Task card B:------
+--------------------------------------------
+    ADVANCED EXTENSION Task card B
+--------------------------------------------
 --Are there any duplicate emails?
 SELECT COUNT(email) AS non_null_emails,
        COUNT(DISTINCT email) AS unique_emails
@@ -53,7 +55,7 @@ ORDER BY customer_count DESC;
 SELECT * FROM customers
 WHERE registration_date >= '2024-07-01'
 ORDER BY registration_date DESC;
----
+-More recent customers
 SELECT COUNT(*) AS recent_customers
 FROM customers
 WHERE registration_date >= '2024-07-01';
