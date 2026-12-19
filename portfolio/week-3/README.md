@@ -18,4 +18,7 @@ I choose **Query 2 (customers who never bought, by City)** because using a `LEFT
 - However, multiple active items have dropped into low or negative stock (`REORDER` status), risking stockouts on high-demand items. 
 - Recommendations:  delete **12 duplicate product rows** and restock flagged **`REORDER`** items, prioritising top 3 **Footwear, Men's, and Women's**  in physical stores, whilst testing campaigns online to boost nationwide orders.
 
+
+**Screenshot** (individual/week3_role_c_products_inventory.png): Shows the inventory join result table displaying stock levels across locations (quantity_available vs. reorder_point) and flagging low or out-of-stock items as REORDER.
+
 Team's shared output: https://docs.google.com/presentation/d/1sSRWffqWnTC1wo932a9ECXT5MVsCIzG0WYMVsLj1UQ0/edit?usp=sharing
