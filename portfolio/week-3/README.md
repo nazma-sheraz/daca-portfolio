@@ -16,6 +16,6 @@ I choose **Query 2 (customers who never bought, by City)** because using a `LEFT
 - Revenue is heavily concentrated in our top 3 categories-**Footwear (`26.6%`)**, **Men's (`25.8%`)**, and **Women's (`23.6%`)**, generating **`76.0%` of total product revenue**.
 - Combining `products`, `sales`, and `inventory` confirmed **`€0` is tied up in unsold dead stock**.
 - However, multiple active items have dropped into low or negative stock (`REORDER` status), risking stockouts on high-demand items. 
-- Recommendations: should delete the **12 duplicate product rows** and restock flagged **`REORDER`** items, prioritising  top 3 **Footwear, Men's, and Women's**  in physical stores, whilst testing campaigns online to boost nationwide orders.
+- Recommendations:  delete **12 duplicate product rows** and restock flagged **`REORDER`** items, prioritising top 3 **Footwear, Men's, and Women's**  in physical stores, whilst testing campaigns online to boost nationwide orders.
 
 Team's shared output: https://docs.google.com/presentation/d/1sSRWffqWnTC1wo932a9ECXT5MVsCIzG0WYMVsLj1UQ0/edit?usp=sharing
