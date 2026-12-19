@@ -12,7 +12,7 @@ AI helped explain `INNER JOIN`, `LEFT JOIN`, and `GROUP BY` rules and check quer
 I choose **Query 2 (customers who never bought, by City)** because using a `LEFT JOIN` makes it easy to spot registered users with zero orders, showing Anna that Tallinn (231) and Tartu (133) hold the largest pools of registered non-buyers, giving Anna clear geographic priorities for a first-purchase welcome email campaign.
 
 ## Group work-Role C: Products & Inventory - Summary & recommendations
-- Across 362 catalog rows, all **350 real products** have recorded sales and tracked stock across 4 locations (`1,400` rows), whereas **12 rows (`product_id 1351–1362`)** have zero sales and `NULL` inventory-confirming they are duplicate entries.
+- Across 362 catalog rows, all **350 real products** have recorded sales and tracked stock across 4 locations (`1,400` rows), whereas **12 rows (`product_id 1351–1362`)** have zero sales and `NULL` inventory-confirming they're duplicate entries.
 - Revenue is heavily concentrated in our top 3 categories-**Footwear (`26.6%`)**, **Men's (`25.8%`)**, and **Women's (`23.6%`)**, generating **`76.0%` of total product revenue**.
 - Combining `products`, `sales`, and `inventory` confirmed **`€0` is tied up in unsold dead stock**.
 - However, multiple active items have dropped into low or negative stock (`REORDER` status), risking stockouts on high-demand items. 
