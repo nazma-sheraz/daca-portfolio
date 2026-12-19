@@ -17,5 +17,10 @@
 #### Final presentation pick (week 10)
 I choose **duplicates** - because finding 5,116 duplicate rows shows that this many are counted twice, and this is why we need to clean the data before calculating real sales totals.
 
-#### Team's shared data landscape slide: https://docs.google.com/presentation/d/10CKXywuXI2M7SzYjDbUw6Oo9ajuZGbvEAq9xdQsC_q4/edit?usp=sharing
+## Group work-Task card B: Customer data - Summary & recommendations
+We have a solid customer base of 3,105 customer rows, across 9 columns. Earliest registration is from Jan 2, 2020, latest Feb 27, 2025. But, The main issues were 380 missing emails and 130 duplicate emails.  
+Also, 12 actual cities appeared as 54 distinct ones because SQL counts extra spaces and text variations as separate records. So, customer counts per city are scattered—making it hard to see where most of our customers actually come from. I recommend to hold off on setting budgets or salesgoals until we clean the data; remove duplicate emails, file/flag the missing emails and standardise text formatting for cities to ensure consistent future inputs, e.g. drop down selection.
+
+
+Team's shared data landscape slide: https://docs.google.com/presentation/d/10CKXywuXI2M7SzYjDbUw6Oo9ajuZGbvEAq9xdQsC_q4/edit?usp=sharing
 
